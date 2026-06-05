@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "710079944269",
+    "project_id": "online-courses-service-account",
+    "storage_bucket": "online-courses-service-account.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:710079944269:android:51d0ea7754188eca8dee04",
+        "android_client_info": {
+          "package_name": "com.example.onlinecourses"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdXV7vPMbvGPxJa1aI_JI2HJCTUK0vFbA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:710079944269:android:e040cee47c8446818dee04",
+        "android_client_info": {
+          "package_name": "com.example.onlinecoursesclient"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdXV7vPMbvGPxJa1aI_JI2HJCTUK0vFbA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
